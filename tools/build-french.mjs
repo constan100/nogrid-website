@@ -33,7 +33,7 @@ for (const page of pages) {
   html = html.replace(/(<link rel="canonical" href="https:\/\/mehdihrairi\.com\/nogrid\/)/, '$1fr/');
   // The language link points back to the English page.
   html = html.replace(/<a class="lang-switch" href="[^"]*"[^>]*>[^<]*<\/a>/,
-    `<a class="lang-switch" href="../${page.replace('index.html', '')}" hreflang="en" lang="en">EN</a>`);
+    `<a class="lang-switch" href="/nogrid/${page.replace('index.html', '')}" hreflang="en" lang="en">EN</a>`);
   const out = join(root, 'fr', page);
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);
