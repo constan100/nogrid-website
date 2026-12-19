@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Nogrid</title>
+<meta name="description" content="Help with Nogrid, the offline travel app.">
+<link rel="canonical" href="https://mehdihrairi.com/nogrid/support">
+<meta name="theme-color" content="#136F63">
+<link rel="icon" href="../brand.svg">
+<link rel="apple-touch-icon" href="../brand.svg">
+<style>
+:root { --ink:#15201e; --muted:#5a6866; --line:#e3ebe9; --bg:#f5f8f7; --card:#fff; --brand:#136F63; --brand2:#0E4F47; --soft:#e7f3f0; --amber:#F5A623; --amberSoft:#fff4dc; --shadow:0 1px 2px rgba(16,40,36,.05),0 8px 24px rgba(16,40,36,.06); }
+@media (prefers-color-scheme: dark) { :root { --ink:#e9f1ef; --muted:#9fb0ac; --line:#23302e; --bg:#0c1312; --card:#141e1c; --brand:#5CC2B2; --soft:#16302d; --amberSoft:#33270f; --shadow:0 1px 2px rgba(0,0,0,.3); } }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16.5px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:var(--brand); text-underline-offset:3px; }
+.wrap { max-width:860px; margin:0 auto; padding:0 22px; }
+.top { background:radial-gradient(120% 140% at 0% 0%,#1F8E7E 0%,#136F63 45%,#0B3F39 100%); color:#fff; position:relative; overflow:hidden; }
+.top::after { content:""; position:absolute; inset:auto -10% -60% auto; width:520px; height:520px; border-radius:50%; background:radial-gradient(circle,rgba(255,200,87,.22),transparent 65%); pointer-events:none; }
+.nav { display:flex; align-items:center; justify-content:space-between; padding:18px 0; position:relative; z-index:1; }
+.brand { display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; font-weight:700; font-size:18px; letter-spacing:-.01em; }
+.brand .appicon { width:34px; height:34px; filter:drop-shadow(0 2px 6px rgba(0,0,0,.25)); }
+.links { display:flex; gap:6px; }
+.links a { color:rgba(255,255,255,.85); text-decoration:none; font-size:15px; padding:7px 12px; border-radius:999px; }
+.links a:hover, .links a[aria-current] { background:rgba(255,255,255,.14); color:#fff; }
+.hero { padding:34px 0 64px; position:relative; z-index:1; }
+.eyebrow { display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:#FFE2A8; }
+.eyebrow .ic { width:16px; height:16px; }
+.hero h1 { font-size:clamp(32px,6vw,46px); line-height:1.08; letter-spacing:-.025em; margin:10px 0 12px; }
+.hero p { margin:0; max-width:600px; font-size:18px; color:rgba(255,255,255,.86); }
+.meta { margin-top:18px; font-size:14px; color:rgba(255,255,255,.7); }
+.content { margin-top:-34px; position:relative; z-index:2; padding-bottom:40px; }
+.pills { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.pill { background:var(--card); border-radius:16px; padding:16px; box-shadow:var(--shadow); display:flex; gap:12px; align-items:center; }
+.pill .badge { flex:none; width:42px; height:42px; border-radius:12px; background:var(--soft); color:var(--brand); display:grid; place-items:center; }
+.pill .badge .ic { width:22px; height:22px; }
+.pill b { display:block; font-size:15.5px; line-height:1.3; }
+.pill span { font-size:13.5px; color:var(--muted); line-height:1.35; display:block; }
+.card { background:var(--card); border-radius:20px; padding:26px 28px; box-shadow:var(--shadow); margin-top:16px; }
+.card h2 { display:flex; align-items:center; gap:12px; font-size:21px; letter-spacing:-.01em; margin:0 0 6px; }
+.card h2 .badge { width:36px; height:36px; border-radius:10px; background:var(--soft); color:var(--brand); display:grid; place-items:center; flex:none; }
+.card h2 .badge .ic { width:20px; height:20px; }
+.card > p { margin:6px 0 0; color:var(--muted); }
+.rows { list-style:none; margin:14px 0 0; padding:0; }
+.rows li { display:flex; gap:14px; padding:14px 0; border-top:1px solid var(--line); }
+.rows li:first-child { border-top:0; padding-top:6px; }
+.rows .ic { flex:none; width:22px; height:22px; color:var(--brand); margin-top:2px; }
+.rows b { display:block; }
+.rows p { margin:2px 0 0; color:var(--muted); font-size:15.5px; }
+.callout { display:flex; gap:12px; align-items:flex-start; background:var(--amberSoft); border-radius:14px; padding:14px 16px; margin-top:16px; font-size:15.5px; }
+.callout .ic { flex:none; width:22px; height:22px; color:var(--amber); }
+.toc { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 0; }
+.toc a { font-size:14px; text-decoration:none; background:var(--card); box-shadow:var(--shadow); padding:7px 13px; border-radius:999px; color:var(--ink); }
+.toc a:hover { color:var(--brand); }
+details { border-top:1px solid var(--line); }
+details:first-of-type { border-top:0; }
+summary { list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:16px 0; font-weight:600; font-size:16.5px; }
+summary::-webkit-details-marker { display:none; }
+summary::after { content:""; flex:none; width:10px; height:10px; border-right:2px solid var(--muted); border-bottom:2px solid var(--muted); transform:rotate(45deg); transition:transform .2s; margin-inline-end:4px; }
+details[open] summary::after { transform:rotate(-135deg); }
+details > div { padding:0 0 16px; color:var(--muted); }
+details > div p { margin:0 0 8px; }
+.steps { counter-reset:s; list-style:none; padding:0; margin:14px 0 0; display:grid; gap:10px; }
+.steps li { counter-increment:s; display:flex; gap:14px; align-items:flex-start; }
+.steps li::before { content:counter(s); flex:none; width:28px; height:28px; border-radius:50%; background:var(--brand); color:#fff; font-weight:700; font-size:14px; display:grid; place-items:center; margin-top:1px; }
+.contact { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; background:linear-gradient(135deg,var(--brand),var(--brand2)); color:#fff; border-radius:20px; padding:24px 28px; margin-top:16px; box-shadow:var(--shadow); }
+.contact h2 { margin:0; font-size:21px; }
+.contact p { margin:4px 0 0; color:rgba(255,255,255,.82); }
+.btn { display:inline-flex; align-items:center; gap:8px; background:#fff; color:#0E4F47; font-weight:700; text-decoration:none; padding:12px 18px; border-radius:999px; }
+.btn .ic { width:19px; height:19px; }
+.features { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:16px; }
+.feature { background:var(--card); border-radius:18px; padding:20px; box-shadow:var(--shadow); }
+.feature .badge { width:40px; height:40px; border-radius:12px; background:var(--soft); color:var(--brand); display:grid; place-items:center; margin-bottom:10px; }
+.feature .badge .ic { width:22px; height:22px; }
+.feature b { display:block; font-size:17px; }
+.feature p { margin:4px 0 0; color:var(--muted); font-size:15.5px; }
+footer { border-top:1px solid var(--line); margin-top:30px; padding:22px 0 40px; color:var(--muted); font-size:14px; display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:space-between; }
+footer a { color:var(--muted); }
+@media (max-width:640px) { .pills, .features { grid-template-columns:1fr; } .card { padding:22px 20px; } .links a { padding:6px 9px; font-size:14px; } .hero { padding:22px 0 58px; } }
+</style>
+<link rel="stylesheet" href="../subpage.css">
+</head>
+<body>
+<div class="top">
+  <div class="wrap">
+    <nav class="nav"><a class="brand" href="../index.html"><img src="../brand.svg" alt="" width="38" height="38"><span>Nogrid</span></a><div class="links"><a href="../support/index.html" aria-current="page">Support</a><a href="../privacy/index.html">Privacy</a></div></nav>
+    <div class="hero">
+      <div class="eyebrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-1 .7-1.5 1.2-1.5 2.5M12 17h.01"/></svg>Support</div>
+      <h1>How can we help?</h1>
+      <p>Answers to common questions, and a real person when you need one.</p>
+      
+    </div>
+  </div>
+</div>
+<main class="wrap content">
+<div class="pills"><div class="pill"><div class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 01-.6-10A6.5 6.5 0 0118.6 9 4.5 4.5 0 0118 18"/><path d="M12 11v9M9 17l3 3 3-3"/></svg></div><div><b>Download once</b><span>Languages and maps, on Wi-Fi</span></div></div><div class="pill"><div class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15l-8-4V5a1.5 1.5 0 00-3 0v6l-8 4v2l8-2v4l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-4l8 2z"/></svg></div><div><b>Works offline</b><span>Everything in airplane mode</span></div></div><div class="pill"><div class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></div><div><b>Real answers</b><span>Written by the developer</span></div></div></div><section class="card" id="before"><h2><span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Before your trip</h2><p>Five minutes on Wi-Fi, and Nogrid is ready for the whole trip.</p>
+<ol class="steps"><li><div><b>Download your languages and city maps.</b><br>Settings › My downloads. A language is about 50 MB.</div></li>
+<li><div><b>Allow the speech download.</b><br>On iOS 26, Nogrid offers it under the microphone, for each language.</div></li>
+<li><div><b>Open Trip check.</b><br>☰ on the Talk page: it says whether everything works without internet.</div></li></ol></section>
+<section class="card" id="faq"><h2><span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-1 .7-1.5 1.2-1.5 2.5M12 17h.01"/></svg></span>Common questions</h2>
+<details><summary>Does it really work without internet?</summary><div><p>Yes. Once a language is downloaded, Talk, the camera, phrases, SOS, the map and the currency converter all work in airplane mode.</p></div></details><details><summary>The microphone does not hear one of the languages</summary><div><p>The iPhone needs its offline speech model for that language. On iOS 26, Nogrid offers to download it right under the microphone. On older iOS, add the language as a keyboard, then turn on Dictation.</p></div></details><details><summary>Can a translation be wrong?</summary><div><p>Yes, machine translation can be wrong. For important things, show the phrasebook cards: they are written by people.</p></div></details><details><summary>Does Nogrid call emergency services for me?</summary><div><p>No. SOS never calls by itself, and it does not replace emergency services. Call the local number yourself, or show the card that asks someone to call for you.</p></div></details><details><summary>How do I free up space?</summary><div><p>Open <b>My downloads</b>: each language and city map shows its size, and can be deleted. You can download it again later.</p></div></details><details><summary>How do I delete my data?</summary><div><p><b>Settings › Erase my personal data</b> deletes everything about you at once. Read the <a href="../privacy/index.html">privacy policy</a> for details.</p></div></details>
+</section>
+<section class="contact"><div><h2>Still need help?</h2><p>Tell us which iPhone and iOS version you use. We answer every message.</p></div><a class="btn" href="mailto:nogrid@mehdihrairi.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>Write to us</a></section>
+<footer><span>© 2026 Mehdi Hrairi</span><span><a href="../index.html">Nogrid</a> · <a href="../support/index.html">Support</a> · <a href="../privacy/index.html">Privacy policy</a> · <a href="mailto:nogrid@mehdihrairi.com">nogrid@mehdihrairi.com</a></span></footer>
+</main>
+</body>
+</html>

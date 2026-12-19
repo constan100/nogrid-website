@@ -1,0 +1,8 @@
+{
+  "name": "nogrid-website",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./",
+    "base_path": "/nogrid",
+  },
+}

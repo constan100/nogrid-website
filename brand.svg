@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#278d7c"/><stop offset="1" stop-color="#0b443d"/></linearGradient>
+ <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#91d8ef"/><stop offset="1" stop-color="#d0ebe7"/></linearGradient>
+ <linearGradient id="earth" x2=".7" y2="1"><stop stop-color="#46a68e"/><stop offset="1" stop-color="#0b594e"/></linearGradient>
+ <clipPath id="window"><rect x="29" y="15" width="42" height="70" rx="21"/></clipPath>
+</defs>
+<rect width="100" height="100" rx="23" fill="url(#bg)"/>
+<rect x="21" y="8" width="58" height="84" rx="29" fill="#c6e5db"/>
+<rect x="25" y="11" width="50" height="78" rx="25" fill="#f3fbef"/>
+<g clip-path="url(#window)">
+ <rect x="29" y="15" width="42" height="70" fill="url(#sky)"/>
+ <path d="M27 33c3-4 6-4 9-2 2-6 10-7 14 0 4-2 8-1 10 2z" fill="#fff" opacity=".85"/>
+ <circle cx="49" cy="99" r="44" fill="url(#earth)"/>
+ <path d="m31 64 8-6 9 2 3 6-5 4 2 5-9 5-6-4zm28-6 8 2 6 6-2 7-8-4-4-5z" fill="#a2c998" opacity=".8"/>
+ <path d="M26 79q22-10 48-5" stroke="#88c9ac" fill="none" stroke-width="1" opacity=".7"/>
+</g>
+<path d="M50 43c-6 0-10 4-10 9 0 7 10 17 10 17s10-10 10-17c0-5-4-9-10-9z" fill="#ffc34c" stroke="#aa7621" stroke-width="1"/>
+<circle cx="50" cy="52" r="3.5" fill="#175448"/>
+</svg>
