@@ -11,7 +11,11 @@
 <link rel="apple-touch-icon" href="../brand.svg">
 <style>
 :root { --ink:#15201e; --muted:#5a6866; --line:#e3ebe9; --bg:#f5f8f7; --card:#fff; --brand:#136F63; --brand2:#0E4F47; --soft:#e7f3f0; --amber:#F5A623; --amberSoft:#fff4dc; --shadow:0 1px 2px rgba(16,40,36,.05),0 8px 24px rgba(16,40,36,.06); }
-@media (prefers-color-scheme: dark) { :root { --ink:#e9f1ef; --muted:#9fb0ac; --line:#23302e; --bg:#0c1312; --card:#141e1c; --brand:#5CC2B2; --soft:#16302d; --amberSoft:#33270f; --shadow:0 1px 2px rgba(0,0,0,.3); } }
+@media (prefers-color-scheme:dark) {
+ :root:not([data-theme="light"]) { --ink:#e9f1ef; --muted:#9fb0ac; --line:#23302e; --bg:#0c1312; --card:#141e1c; --brand:#5CC2B2; --soft:#16302d; --amberSoft:#33270f; --shadow:0 1px 2px rgba(0,0,0,.3); }
+}
+:root[data-theme="dark"] { --ink:#e9f1ef; --muted:#9fb0ac; --line:#23302e; --bg:#0c1312; --card:#141e1c; --brand:#5CC2B2; --soft:#16302d; --amberSoft:#33270f; --shadow:0 1px 2px rgba(0,0,0,.3); }
+
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; background:var(--bg); color:var(--ink); font:16.5px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
@@ -79,13 +83,18 @@ details > div p { margin:0 0 8px; }
 footer { border-top:1px solid var(--line); margin-top:30px; padding:22px 0 40px; color:var(--muted); font-size:14px; display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:space-between; }
 footer a { color:var(--muted); }
 @media (max-width:640px) { .pills, .features { grid-template-columns:1fr; } .card { padding:22px 20px; } .links a { padding:6px 9px; font-size:14px; } .hero { padding:22px 0 58px; } }
+.theme-toggle { display:inline-grid; place-items:center; width:38px; height:38px; border-radius:50%; border:1px solid var(--line); background:transparent; color:inherit; font-size:18px; line-height:1; cursor:pointer }
+:root[data-theme="light"] { color-scheme:light }
+:root[data-theme="dark"] { color-scheme:dark }
 </style>
 <link rel="stylesheet" href="../subpage.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../theme.js" defer></script>
 </head>
 <body>
 <div class="top">
   <div class="wrap">
-    <nav class="nav"><a class="brand" href="../index.html"><img src="../brand.svg" alt="" width="38" height="38"><span>Nogrid</span></a><div class="links"><a href="../support/index.html" aria-current="page">Support</a><a href="../privacy/index.html">Privacy</a></div></nav>
+    <nav class="nav"><a class="brand" href="../index.html"><img src="../brand.svg" alt="" width="38" height="38"><span>Nogrid</span></a><div class="links"><a href="../support/index.html" aria-current="page">Support</a><a href="../privacy/index.html">Privacy</a><button class="theme-toggle" type="button" aria-label="Switch theme">☾</button></div></nav>
     <div class="hero">
       <div class="eyebrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-1 .7-1.5 1.2-1.5 2.5M12 17h.01"/></svg>Support</div>
       <h1>How can we help?</h1>
