@@ -18,7 +18,10 @@
   const transition = 900;
   const sceneNames = [...names, 'all'];
   const cycleDuration = duration * sceneNames.length;
-  const labels = { talk: 'Talk', camera: 'Camera', map: 'Map', phrases: 'Phrases', all: 'All four' };
+  const fr = document.documentElement.lang === 'fr';
+  const labels = fr
+    ? { talk: 'Discussion', camera: 'Caméra', map: 'Carte', phrases: 'Phrases', all: 'Les quatre' }
+    : { talk: 'Talk', camera: 'Camera', map: 'Map', phrases: 'Phrases', all: 'All four' };
 
   let time = 0;
   let playing = !reducedMotion.matches;
@@ -94,8 +97,8 @@
     const suspended = !visible || document.hidden;
     art.classList.toggle('is-paused', !playing);
     art.classList.toggle('is-suspended', suspended);
-    pause.textContent = playing ? 'Ⅱ Pause' : '▶ Play';
-    pause.setAttribute('aria-label', playing ? 'Pause animation' : 'Play animation');
+    pause.textContent = playing ? 'Ⅱ Pause' : (fr ? '▶ Lecture' : '▶ Play');
+    pause.setAttribute('aria-label', fr ? (playing ? 'Mettre l’animation en pause' : 'Lancer l’animation') : (playing ? 'Pause animation' : 'Play animation'));
     if (!playing || suspended) {
       if (frameId) cancelAnimationFrame(frameId);
       frameId = 0;
@@ -122,7 +125,7 @@
     playing = false;
     draw();
     updatePlayback();
-    status.textContent = 'Showing ' + labels[button.dataset.seek] + ' preview';
+    status.textContent = (fr ? 'Aperçu : ' : 'Showing ') + labels[button.dataset.seek] + (fr ? '' : ' preview');
   }));
   pause.addEventListener('click', () => {
     playing = !playing;
