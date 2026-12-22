@@ -205,5 +205,6 @@ export const french = {
   "Nogrid works on your phone, without an account and without collecting your data.": "Nogrid fonctionne sur votre téléphone, sans compte et sans collecter vos données.",
   "nogrid@mehdihrairi.com": "nogrid@mehdihrairi.com",
   "On this page": "Sur cette page",
-  "Help with Nogrid, the offline travel app.": "Aide pour Nogrid, l’application de voyage hors ligne."
+  "Help with Nogrid, the offline travel app.": "Aide pour Nogrid, l’application de voyage hors ligne.",
+  "Download on the App Store": "Télécharger dans l’App Store"
 };
