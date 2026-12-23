@@ -37,3 +37,26 @@ a:focus-visible,summary:focus-visible { outline:3px solid #e6a51a; outline-offse
 .lang-switch { display:inline-grid; place-items:center; min-width:38px; height:38px; padding:0 10px; border-radius:99px; border:1px solid var(--line); color:inherit; font-weight:700; font-size:13px; text-decoration:none }
 
 ::view-transition-old(root),::view-transition-new(root) { animation:none; mix-blend-mode:normal }
+
+/* Same header and width as the main page */
+.wrap { width:min(1220px,calc(100% - 64px)); max-width:none; padding:0; margin-inline:auto }
+.top .wrap { max-width:none }
+.site-header { position:relative; z-index:4 }
+.nav-wrap { width:min(1220px,calc(100% - 64px)); margin-inline:auto; min-height:84px; display:flex; align-items:center; justify-content:space-between; gap:24px }
+.site-header .brand { display:inline-flex; align-items:center; gap:11px; color:var(--ink); text-decoration:none; font-size:26px; font-weight:750; letter-spacing:-1.3px; line-height:1; text-shadow:none }
+.site-header .brand img { width:42px; height:42px; border-radius:12px; box-shadow:0 3px 9px rgba(20,22,28,.14) }
+.main-nav { display:flex; align-items:center; gap:30px }
+.main-nav a { color:var(--muted); font-weight:600; text-decoration:none; font-size:15px; padding:0; background:none }
+.main-nav a:hover,.main-nav a[aria-current] { color:var(--brand); text-decoration:underline; text-underline-offset:4px; background:none }
+.header-end { display:flex; align-items:center; gap:10px }
+.nav-cta { display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); background:var(--card); border-radius:99px; color:var(--brand); text-decoration:none; font-weight:700; font-size:14px; padding:9px 16px }
+.nav-cta .icon { width:18px; height:18px }
+@media (max-width:900px) { .wrap,.nav-wrap { width:calc(100% - 40px) } .main-nav { gap:16px } }
+@media (max-width:680px) {
+ .wrap,.nav-wrap { width:calc(100% - 28px) }
+ .nav-wrap { min-height:68px; flex-wrap:wrap; gap:0 10px; padding:10px 0 }
+ .site-header .brand { font-size:23px } .site-header .brand img { width:35px; height:35px; border-radius:10px }
+ .nav-cta { margin-left:auto; font-size:12px; padding:7px 11px }
+ .main-nav { order:3; width:100%; justify-content:space-between; padding-top:9px; gap:6px }
+ .main-nav a { font-size:13px }
+}

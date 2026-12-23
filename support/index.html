@@ -93,13 +93,13 @@ footer a { color:var(--muted); }
 :root[data-theme="dark"] { color-scheme:dark }
 </style>
 <link rel="stylesheet" href="../subpage.css">
-<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("theme");document.documentElement.dataset.theme=t||"light"}catch(e){}</script>
 <script src="../theme.js" defer></script>
 </head>
 <body>
 <div class="top">
+<header class="site-header"><div class="nav-wrap"><a class="brand" href="../index.html"><img src="../brand.svg" alt="" width="42" height="42"><span>Nogrid</span></a><nav class="main-nav" aria-label="Main navigation"><a href="../index.html#features">Features</a><a href="../index.html#how-it-works">How it works</a><a href="../privacy/index.html">Privacy</a><a href="../support/index.html" aria-current="page">Support</a></nav><div class="header-end"><a class="lang-switch" href="/nogrid/fr/support/" hreflang="fr" lang="fr">FR</a><button class="theme-toggle" type="button" aria-label="Switch theme">☾</button><a class="nav-cta" href="https://apps.apple.com/app/id6849245628" target="_blank" rel="noopener">For iPhone <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></div></header>
   <div class="wrap">
-    <nav class="nav"><a class="brand" href="../index.html"><img src="../brand.svg" alt="" width="38" height="38"><span>Nogrid</span></a><div class="links"><a href="../support/index.html" aria-current="page">Support</a><a href="../privacy/index.html">Privacy</a><a class="lang-switch" href="/nogrid/fr/support/" hreflang="fr" lang="fr">FR</a><button class="theme-toggle" type="button" aria-label="Switch theme">☾</button></div></nav>
     <div class="hero">
       <div class="eyebrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-1 .7-1.5 1.2-1.5 2.5M12 17h.01"/></svg>Support</div>
       <h1>How can we help?</h1>

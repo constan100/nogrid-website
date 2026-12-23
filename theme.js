@@ -1,4 +1,4 @@
-// Light/dark switch. Follows the phone until the visitor picks one; the pick is kept on this browser only.
+// Light/dark switch. Light by default until the visitor picks one; the pick is kept on this browser only.
 (function () {
   var root = document.documentElement;
   var fr = root.lang === 'fr';
