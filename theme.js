@@ -15,9 +15,23 @@
   document.addEventListener('click', function (e) {
     if (!e.target.closest('.theme-toggle')) return;
     var next = current() === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = next;
-    try { localStorage.setItem('theme', next); } catch (_) {}
-    paint();
+    function apply() {
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (_) {}
+      paint();
+    }
+    // The new theme spreads in a circle from the button, like in the app.
+    var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!document.startViewTransition || calm) return apply();
+    var box = e.target.closest('.theme-toggle').getBoundingClientRect();
+    var x = box.left + box.width / 2, y = box.top + box.height / 2;
+    var r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    document.startViewTransition(apply).ready.then(function () {
+      root.animate(
+        { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + r + 'px at ' + x + 'px ' + y + 'px)'] },
+        { duration: 650, easing: 'cubic-bezier(.2,.8,.2,1)', pseudoElement: '::view-transition-new(root)' }
+      );
+    });
   });
   media.addEventListener('change', paint);
   document.addEventListener('DOMContentLoaded', paint);
